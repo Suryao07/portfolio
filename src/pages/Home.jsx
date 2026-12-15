@@ -86,7 +86,7 @@ export default function Home() {
   // Quick Stats Data
   const stats = [
     { label: "TryHackMe Global Ranking", value: "Top 3%", icon: "🛡️" },
-    { label: "CTF Competitions", value: "3+", icon: "🚩" },
+    { label: "CTF Competitions", value: "5+", icon: "🚩" },
     { label: "Certificates & Training", value: "8", icon: "📜" },
     { label: "Academic CGPA / 10", value: "8.03", icon: "🗂️" },
   ];
@@ -153,7 +153,7 @@ export default function Home() {
     {
       title: "Vulnerability Assessment & Testing",
       icon: "🔓",
-      tools: ["Metasploit", "Nessus (Familiarity)", "Nuclei (Familiarity)", "OpenVAS (Familiarity)", "SearchSploit"]
+      tools: ["Metasploit", "Nessus", "Nuclei", "OpenVAS", "SearchSploit"]
     },
     {
       title: "Password Auditing",
@@ -229,7 +229,7 @@ export default function Home() {
     },
     {
       title: "CTF Participation",
-      subtitle: "Participation certificates | 3+ Capture The Flag competitions",
+      subtitle: "Participation certificates | 5+ Capture The Flag competitions",
       icon: "🎯",
       shortName: "CTF"
     },
