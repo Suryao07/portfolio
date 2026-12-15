@@ -5,7 +5,7 @@ import "./Home.css";
 
 export default function Home() {
   const [typedText, setTypedText] = useState("");
-  const fullText = "Exploring hybrid post-quantum cryptographic systems for secure communication  Interested in evaluating how modern encryption techniques perform under real-world attack scenarios.";
+  const fullText = "Currently exploring Active Directory security and API security testing, while researching hybrid post-quantum secure communication using AES-256 and ML-KEM (Kyber-derived) and studying its security and performance.";
   const skillsGridRef = useRef(null);
   const toolsGridRef = useRef(null);
 
@@ -85,30 +85,48 @@ export default function Home() {
 
   // Quick Stats Data
   const stats = [
-    { label: "TryHackMe Rooms  ", value: "104+", icon: "🛡️" },
-    { label: "CTF Challenges Solved ", value: "4+", icon: "🚩" },
-    { label: "Certifications", value: "7+", icon: "📜" },
-    { label: "Security Projects", value: "3+", icon: "🗂️" },
+    { label: "TryHackMe Global Ranking", value: "Top 3%", icon: "🛡️" },
+    { label: "CTF Competitions", value: "3+", icon: "🚩" },
+    { label: "Professional Certifications", value: "2", icon: "📜" },
+    { label: "Academic CGPA / 10", value: "8.03", icon: "🗂️" },
   ];
 
   // Skills Data
   const securitySkills = [
-    { name: "Web Security", icon: "🌐" },
-    { name: "Network Reconnaissance", icon: "📡" },
-    { name: "Vulnerability Assessment", icon: "🛡️" },
+    { name: "Vulnerability Assessment & Penetration Testing (VAPT)", icon: "🛡️" },
+    { name: "Web Application Security", icon: "🌐" },
+    { name: "API Security", icon: "🔗" },
+    { name: "OWASP Top 10", icon: "📋" },
+    { name: "Network Reconnaissance & Enumeration", icon: "📡" },
+    { name: "Manual Vulnerability Testing", icon: "🔍" },
+    { name: "Authentication & Session Security", icon: "🔑" },
+    { name: "SQL Injection, XSS, IDOR & CSRF", icon: "🧩" },
+    { name: "Vulnerability Validation & Reporting", icon: "📝" },
+    { name: "CVSS Fundamentals", icon: "📊" },
+    { name: "Source Code Review Fundamentals", icon: "💻" },
+    { name: "Packet Analysis", icon: "📶" },
+    { name: "OSINT", icon: "🔎" },
+    { name: "Active Directory Fundamentals (Learning)", icon: "🖥️" },
     { name: "Cryptography Fundamentals", icon: "🔐" },
     { name: "CTF Problem Solving", icon: "🎯" },
   ];
 
   const programmingLanguages = [
     { name: "Python", icon: "🐍" },
+    { name: "Bash", icon: "🐚" },
     { name: "JavaScript", icon: "🟨" },
+    { name: "SQL", icon: "💾" },
     { name: "Java", icon: "☕" },
-    { name: "C++", icon: "🔧" },
+    { name: "PowerShell (Fundamentals)", icon: "🖥️" },
     { name: "HTML", icon: "🌐" },
     { name: "CSS", icon: "🎨" },
-    { name: "C", icon: "⚙️" },
-    { name: "SQL", icon: "💾" },
+    { name: "REST APIs", icon: "🔗" },
+    { name: "HTTP/HTTPS", icon: "🌍" },
+    { name: "JWT", icon: "🔑" },
+    { name: "OAuth 2.0", icon: "🔐" },
+    { name: "JSON & XML", icon: "📄" },
+    { name: "Spring Boot", icon: "🍃" },
+    { name: "MySQL", icon: "🗄️" },
   ];
 
   const securityTools = [
@@ -117,105 +135,81 @@ export default function Home() {
     { name: "Wireshark", icon: "🔵" },
     { name: "Metasploit", icon: "🔴" },
     { name: "OWASP ZAP", icon: "🟣" },
-    { name: "Aircrack-ng", icon: "🟡" },
+    { name: "Hashcat", icon: "🟡" },
   ];
 
   // Organized Security Tools by Category
   const securityToolsCategories = [
     {
-      title: "Web Testing",
+      title: "Web & API Security Testing",
       icon: "🌐",
-      tools: ["Burp Suite", "OWASP ZAP", "sqlmap", "Nikto"]
+      tools: ["Burp Suite", "OWASP ZAP", "sqlmap", "Postman", "Nikto"]
     },
     {
-      title: "Recon & Enumeration",
+      title: "Recon, Enumeration & OSINT",
       icon: "📡",
-      tools: ["Nmap", "Gobuster", "Dirb", "Enum4linux", "Whois", "Netdiscover", "DNSRecon", "theHarvester"]
+      tools: ["Nmap", "Gobuster", "ffuf", "Wfuzz", "Shodan", "theHarvester", "DNSRecon", "WHOIS / RDAP", "crt.sh"]
     },
     {
-      title: "Exploitation",
+      title: "Vulnerability Assessment & Testing",
       icon: "🔓",
-      tools: ["Metasploit", "Searchsploit"]
+      tools: ["Metasploit", "Nessus (Familiarity)", "Nuclei (Familiarity)", "OpenVAS (Familiarity)", "SearchSploit"]
     },
     {
-      title: "Password Attacks",
+      title: "Password Auditing",
       icon: "🔑",
-      tools: ["Hydra", "John the Ripper", "Hashcat"]
+      tools: ["Hashcat", "John the Ripper", "Hydra"]
     },
     {
-      title: "Network Analysis",
+      title: "Network & Wireless Analysis",
       icon: "📊",
-      tools: ["Wireshark", "Tcpdump", "Netcat"]
+      tools: ["Wireshark", "tcpdump", "Netcat", "Aircrack-ng", "Wifite"]
     },
     {
-      title: "Wireless Security",
-      icon: "📶",
-      tools: ["Aircrack-ng","Wifite", "fern-wifi-cracker"]
+      title: "Active Directory Security (Learning)",
+      icon: "🖥️",
+      tools: ["BloodHound", "SharpHound"]
     },
     {
-      title: "Environment",
+      title: "Operating Systems & Lab Environments",
       icon: "🐧",
-      tools: ["Kali Linux", "Linux CLI"]
+      tools: ["Kali Linux", "Ubuntu", "Windows", "VirtualBox", "Linux CLI"]
     }
   ];
 
   // Certifications Data
   const certifications = [
-    { 
-      title: "Certified Ethical Hacker (CEH v13)", 
-      subtitle: "EC-Council",
+    {
+      title: "Certified Ethical Hacker (CEH v13)",
+      subtitle: "EC-Council | Aug 2026",
       icon: "🛡️",
       shortName: "CEH"
     },
-    { 
-      title: "ISC2 Certified in Cybersecurity (CC)", 
-      subtitle: "ISC2",
+    {
+      title: "Certified in Cybersecurity (CC)",
+      subtitle: "ISC2 | Jul 2026",
       icon: "🔏",
       shortName: "ISC2 CC"
     },
     {
-      title: "Web Exploit Hunting & Bug Bounty Internship Certificate",
-      subtitle: "EdSkill Academy",
-      icon: "🔐",
-      shortName: "Internship"
-    },
-    { 
-      title: "Pre-Security Certificate",
-      subtitle: "TryHackMe",
-      icon: "🧠",
-      shortName: "TryHackMe"
-    },
-    {
-      title: "Ethical Hacking with AI",
-      subtitle: "Certificate of Training, Internshala",
-      icon: "🤖",
-      shortName: "AI Ethical Hacking"
-    },
-    { 
-      title: "Foundations of Cybersecurity",
-      subtitle: "Google via Coursera",
-      icon: "🌐",
-      shortName: "Google"
-    },
-    { 
       title: "Advanced Diploma in Python Programming",
-      subtitle: "CSC",
+      subtitle: "CSC | Jan 2023",
       icon: "🐍",
       shortName: "Python"
     },
-    { 
-      title: "CTF Participation",
-      subtitle: "3+ Capture The Flag Competitions",
-      icon: "🎯",
-      shortName: "CTF"
+    {
+      title: "Web Exploit Hunting & Bug Bounty Internship Certificate",
+      subtitle: "EdSkill Academy | 10-week remote internship | Apr–Jun 2026",
+      icon: "🔐",
+      shortName: "Internship"
     },
   ];
 
   // Featured Project
   const featuredProject = {
-    name: "DomainScanner",
-    description: "A Python-based reconnaissance tool for subdomain enumeration and directory brute-forcing, designed to identify hidden assets and analyze HTTP responses during security assessments.",
-    tech: ["Python", "Security", "Automation"],
+    name: "RECONX — Automated Web Reconnaissance Platform",
+    description: "A team-built academic cybersecurity project that centralizes eight reconnaissance modules: target validation, DNS enumeration, WHOIS/RDAP, IP discovery, subdomain enumeration, port and service scanning, HTTP/HTTPS and technology analysis, and endpoint/directory discovery. The platform supports passive and active workflows for authorized targets, authentication, structured scan result storage, an interactive dashboard with infrastructure visualization, and PDF reporting. We tested the platform through multiple reconnaissance scans and reviewed module outputs and scan results. My earlier Domain Scanner project is a Python-based tool for subdomain enumeration, directory discovery, and HTTP response classification.",
+    tech: ["Java", "Spring Boot", "MySQL", "Flyway", "JavaScript", "REST APIs", "Web Reconnaissance"],
     link: "/projects",
   };
 
@@ -237,15 +231,15 @@ export default function Home() {
           <h1 className="glow">SURYA PRATAP SINGH</h1>
 
           <p style={{ marginTop: "clamp(1rem, 3vw, 1.5rem)" }}>
-            Aspiring Penetration Tester | Cybersecurity Student
+            Cyber Security Student
           </p>
 
           <p style={{ marginTop: "clamp(1.2rem, 4vw, 2rem)" }}>
-            I'm a cybersecurity student passionate about penetration testing and real-world security. Ranked in the top 4% on TryHackMe with 104+ completed rooms and 14+ badges, I've built hands-on experience in web application security, reconnaissance, vulnerability assessment, and bug bounty methodology. I enjoy learning by breaking things, understanding how they work, and building practical security skills with tools like Burp Suite and Nmap.
+            I'm a B.Tech Computer Science Engineering (Cyber Security) student at Bharath Institute of Higher Education and Research (BIHER), Chennai, graduating in 2027 with a current CGPA of 8.03/10. I hold CEH v13 and ISC2 CC certifications and am ranked in the top 3% globally on TryHackMe. My hands-on practice in web application security, network penetration testing, vulnerability assessment, and OSINT comes from security labs, CTF competitions, a structured internship, and security tool development.
           </p>
 
           <p style={{ marginTop: "clamp(1rem, 3vw, 1.5rem)" }}>
-            Currently seeking opportunities to apply and grow practical cybersecurity skills.
+            During my 10-week remote internship with EdSkill Academy (April–June 2026), I practiced manual testing for SQL injection, XSS, IDOR, and authentication flaws, network enumeration, HTTP analysis, and security reporting in controlled environments. I have participated in 12-hour and 24-hour CTF competitions, solved challenges in web exploitation, cryptography, and OSINT, and led a four-member CTF team. I am seeking a penetration testing internship to apply these skills in professional security assessments.
           </p>
 
           {/* Social Links */}
@@ -309,7 +303,7 @@ export default function Home() {
           </div>
           <div style={availabilityBadge}>
             <span style={availabilityDot}>🟢</span>
-            Available for opportunities
+            Available for penetration testing & VAPT internships
           </div>
         </div>
       </section>
@@ -376,7 +370,7 @@ export default function Home() {
 
         {/* Programming Languages */}
         <div style={skillsSection}>
-          <h3 style={subsectionTitle}>Programming Languages</h3>
+          <h3 style={subsectionTitle}>Programming & Technologies</h3>
           <div className="skills-grid" ref={skillsGridRef} style={skillsGrid}>
             {programmingLanguages.map((lang, index) => (
               <div key={index} style={toolBadge}>
@@ -390,7 +384,7 @@ export default function Home() {
 
       {/* Certifications Section */}
       <section style={sectionStyle}>
-        <h2 style={sectionTitle}>Certifications</h2>
+        <h2 style={sectionTitle}>Certifications & Training</h2>
         <div className="certifications-grid" style={certificationsGrid}>
           {certifications.map((cert, index) => (
             <div 
@@ -414,7 +408,7 @@ export default function Home() {
           ))}
         </div>
         <div style={certificationNote}>
-          <p style={certNoteText}>For verification, please visit my <a href="https://www.linkedin.com/in/surya-pratap-singh-61a41130a" target="_blank" rel="noopener noreferrer" style={linkedInLink}>LinkedIn profile</a></p>
+          <p style={certNoteText}>For credential and training details, please visit my <a href="https://www.linkedin.com/in/surya-pratap-singh-61a41130a" target="_blank" rel="noopener noreferrer" style={linkedInLink}>LinkedIn profile</a></p>
         </div>
       </section>
 
