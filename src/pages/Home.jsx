@@ -87,7 +87,7 @@ export default function Home() {
   const stats = [
     { label: "TryHackMe Global Ranking", value: "Top 3%", icon: "🛡️" },
     { label: "CTF Competitions", value: "3+", icon: "🚩" },
-    { label: "Professional Certifications", value: "2", icon: "📜" },
+    { label: "Certificates & Training", value: "8", icon: "📜" },
     { label: "Academic CGPA / 10", value: "8.03", icon: "🗂️" },
   ];
 
@@ -192,16 +192,46 @@ export default function Home() {
       shortName: "ISC2 CC"
     },
     {
+      title: "Web Exploit Hunting & Bug Bounty Internship Certificate",
+      subtitle: "EdSkill Academy | 10-week remote internship | Apr–Jun 2026",
+      icon: "🔐",
+      shortName: "Internship"
+    },
+    {
+      title: "Pre-Security Certificate",
+      subtitle: "TryHackMe | Feb 2026",
+      icon: "🧠",
+      shortName: "TryHackMe"
+    },
+    {
+      title: "Internship & Job Preparation",
+      subtitle: "Certificate of Training, Internshala | Oct 2025",
+      icon: "💼",
+      shortName: "Job Preparation"
+    },
+    {
+      title: "Ethical Hacking with AI",
+      subtitle: "Certificate of Training, Internshala | Sep 2025",
+      icon: "🤖",
+      shortName: "AI Ethical Hacking"
+    },
+    {
+      title: "Foundations of Cybersecurity",
+      subtitle: "Google via Coursera | Jan 2025",
+      icon: "🌐",
+      shortName: "Google"
+    },
+    {
       title: "Advanced Diploma in Python Programming",
       subtitle: "CSC | Jan 2023",
       icon: "🐍",
       shortName: "Python"
     },
     {
-      title: "Web Exploit Hunting & Bug Bounty Internship Certificate",
-      subtitle: "EdSkill Academy | 10-week remote internship | Apr–Jun 2026",
-      icon: "🔐",
-      shortName: "Internship"
+      title: "CTF Participation",
+      subtitle: "Participation certificates | 3+ Capture The Flag competitions",
+      icon: "🎯",
+      shortName: "CTF"
     },
   ];
 
@@ -235,11 +265,11 @@ export default function Home() {
           </p>
 
           <p style={{ marginTop: "clamp(1.2rem, 4vw, 2rem)" }}>
-            I'm a B.Tech Computer Science Engineering (Cyber Security) student at Bharath Institute of Higher Education and Research (BIHER), Chennai, graduating in 2027 with a current CGPA of 8.03/10. I hold CEH v13 and ISC2 CC certifications and am ranked in the top 3% globally on TryHackMe. My hands-on practice in web application security, network penetration testing, vulnerability assessment, and OSINT comes from security labs, CTF competitions, a structured internship, and security tool development.
+            I'm a cybersecurity student focused on penetration testing, web application security, network security, and OSINT. I hold CEH v13 and ISC2 CC certifications and rank in the top 3% globally on TryHackMe. I've developed practical skills through security labs, CTF competitions, internship training, and security tool development, including RECONX.
           </p>
 
           <p style={{ marginTop: "clamp(1rem, 3vw, 1.5rem)" }}>
-            During my 10-week remote internship with EdSkill Academy (April–June 2026), I practiced manual testing for SQL injection, XSS, IDOR, and authentication flaws, network enumeration, HTTP analysis, and security reporting in controlled environments. I have participated in 12-hour and 24-hour CTF competitions, solved challenges in web exploitation, cryptography, and OSINT, and led a four-member CTF team. I am seeking a penetration testing internship to apply these skills in professional security assessments.
+            Currently seeking a penetration testing internship to apply my skills and gain professional security assessment experience.
           </p>
 
           {/* Social Links */}
